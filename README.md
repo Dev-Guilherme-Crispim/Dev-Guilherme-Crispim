@@ -1,16 +1,15 @@
-## Hi there 👋
+🤙🏿 Olá, eu sou o Guilherme Crispim!
+--
+<div>
+  <ul>
+<li>🎓 Estudante de Front-end</li>
+<li>💻 Em constante evolução</li>
+<li>🔥 Construindo minha basa de desenvolvedor web</li>
+<li>💼 Bolsista de Front-End pelo Instituto PROA em parceiria com Serasa Experian</li>
+  </ul>
+  </div>
 
-<!--
-**Dev-Guilherme-Crispim/Dev-Guilherme-Crispim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Sobre mim
+---
+Atualmente estou focado em aprender e buscar constante evolução no ***desenvolvimento Front-end***.
+Acredito que a prática constrói resultados maravilhosos.

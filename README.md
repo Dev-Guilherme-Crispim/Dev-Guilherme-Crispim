@@ -4,7 +4,7 @@
   <ul>
 <li>🎓 Estudante de Front-end</li>
 <li>💻 Em constante evolução</li>
-<li>🔥 Construindo minha basa de desenvolvedor web</li>
+<li>🔥 Construindo minha base de desenvolvedor web</li>
 <li>💼 Bolsista de Front-End pelo Instituto PROA em parceiria com Serasa Experian</li>
   </ul>
   </div>
